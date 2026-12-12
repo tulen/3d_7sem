@@ -1,0 +1,19 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Запуск DepthMap 7",
+      "type": "cppvsdbg",
+      "request": "launch",
+      "program": "${workspaceFolder}\\build\\depthmap_vrml.exe",
+      "args": [
+        "${workspaceFolder}\\data\\input\\DepthMap_7.dat",
+        "${workspaceFolder}\\output\\DepthMap_7.wrl"
+      ],
+      "cwd": "${workspaceFolder}",
+      "stopAtEntry": false,
+      "preLaunchTask": "Build DepthMap",
+      "console": "integratedTerminal"
+    }
+  ]
+}
